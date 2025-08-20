@@ -1,0 +1,13 @@
+modelcontextprotocol[tui]
+yt-dlp
+beautifulsoup4
+requests
+pillow
+imagehash
+gitpython
+tqdm
+moviepy
+imageio
+imageio-ffmpeg
+faster-whisper
+
